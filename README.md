@@ -13,8 +13,6 @@ I am learning how to contribute to open-source projects as a beginner.
 - Become a confident open-source contributor
 ## What I Am Learning
 I am starting from the basics and documenting my progress here.
-## What I Am Learning
-I am starting from the basics and documenting my progress here.
 ### Skills I plan to Lear
 - Git and GitHub
 - Markdown
